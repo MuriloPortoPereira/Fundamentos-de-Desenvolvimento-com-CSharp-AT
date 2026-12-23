@@ -1,0 +1,149 @@
+Teste 1:
+
+1
+123
+0000000000001
+Banho e Tosa
+Estetica
+2020
+1
+
+Saida do Terminal 1:
+
+PataFelizes - PetShop e Veterinaria
+1 - Cadastrar serviço de estética
+2 - Cadastrar serviço de hospedagem (hotel ou internação)
+3 - Listar serviços
+4 - Agendar um serviço
+5 - Buscar por código do serviço
+6 - Salvar em JSON
+7 - Carregar do JSON
+8 - Serviços por categoria
+0 - Sair
+Escolha: 1
+Código do serviço (13 números): 123
+Código inválido. Digite exatamente 13 números.
+Código do serviço (13 números): 0000000000001
+Nome: Banho e Tosa
+Categoria (Estetica, Hospedagem ou Veterinario): Estetica
+Ano de criação: 2020
+Estação de atendimento (ex.: 2): 1
+Serviço de estética cadastrado!
+
+
+Teste 2:
+
+2
+0000000000101
+Hotel Canino
+Hospedagem
+2022
+10
+
+Saida do Terminal 2:
+
+Escolha: 2
+Código do serviço (13 números): 0000000000101
+Nome: Hotel Canino
+Categoria (Estetica, Hospedagem ou Veterinario): Hospedagem
+Ano de criação: 2022
+Dias até a saída prevista (a partir de hoje): 10
+Serviço de hospedagem cadastrado!
+
+
+Teste 3:
+
+3
+
+Saida do Terminal 3:
+
+Escolha: 3
+
+Banho e Tosa (Estetica, 2020) - código 0000000000001
+  Disponível - estação 1 livre.
+
+Hotel Canino (Hospedagem, 2022) - código 0000000000101
+  Disponível - restam 3 vagas no canil.
+
+
+Teste 4:
+
+4
+0000000000001
+
+Saida do Terminal 4:
+
+Escolha: 4
+Código do serviço a agendar: 0000000000001
+Agendamento registrado: Banho e Tosa
+
+
+Teste 5:
+
+4
+0000000000001
+
+Saida do Terminal 5:
+
+Escolha: 4
+Código do serviço a agendar: 0000000000001
+Não foi possível agendar: O serviço de código 0000000000001 já está agendado.
+
+
+Teste 6:
+
+5
+0000000000001
+
+Saida do Terminal 6:
+
+Escolha: 5
+Código do serviço a buscar: 0000000000001
+Banho e Tosa está em atendimento. Tente outro horário.
+
+
+Teste 7:
+
+8
+
+Saida do Terminal 7:
+
+Escolha: 8
+Estetica - 1 serviço(s)
+   - Banho e Tosa
+Hospedagem - 1 serviço(s)
+   - Hotel Canino
+
+
+Teste 8:
+
+6
+
+Saida do Terminal 8:
+
+Escolha: 6
+Salvo em /home/mukas/Desktop/Fundamentos de Desenvolvimento com CSharp/PetShopAT/bin/Debug/net10.0/arquivos/petshop.json
+
+
+Teste 9:
+
+7
+
+Saida do Terminal 9:
+
+Escolha: 7
+2 serviço(s) carregado(s).
+
+
+Teste 10:
+
+0
+
+Saida do Terminal 10:
+
+Escolha: 0
+Boas festas, professor! Feliz Natal e um ótimo Ano Novo para você e sua família!
+
+Agendamentos registrados hoje: 1
+
+Process finished with exit code 0.

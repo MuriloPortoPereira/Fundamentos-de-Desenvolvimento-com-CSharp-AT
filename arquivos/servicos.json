@@ -1,0 +1,46 @@
+{
+  "Esteticas": [
+    {
+      "EstacaoAtendimento": "C1-P1",
+      "EstacaoOcupada": false,
+      "Nome": "Banho e Tosa",
+      "Categoria": "Estetica",
+      "AnoCriacao": 2015,
+      "CodigoServico": "7891000100011"
+    },
+    {
+      "EstacaoAtendimento": "C1-P3",
+      "EstacaoOcupada": false,
+      "Nome": "Banho Terap\u00EAutico",
+      "Categoria": "Veterinario",
+      "AnoCriacao": 2019,
+      "CodigoServico": "7891000100022"
+    },
+    {
+      "EstacaoAtendimento": "C2-P2",
+      "EstacaoOcupada": false,
+      "Nome": "Limpeza de Ouvido",
+      "Categoria": "Veterinario",
+      "AnoCriacao": 2021,
+      "CodigoServico": "7891000100039"
+    }
+  ],
+  "Hospedagens": [
+    {
+      "DataPrevistaSaida": "2027-03-20T00:00:00-03:00",
+      "VagasOcupadas": 0,
+      "Nome": "Interna\u00E7\u00E3o Veterin\u00E1ria",
+      "Categoria": "Veterinario",
+      "AnoCriacao": 2012,
+      "CodigoServico": "7891000100046"
+    },
+    {
+      "DataPrevistaSaida": "2027-01-19T00:00:00-03:00",
+      "VagasOcupadas": 0,
+      "Nome": "Hotel Canino",
+      "Categoria": "Hospedagem",
+      "AnoCriacao": 2018,
+      "CodigoServico": "7891000100053"
+    }
+  ]
+}

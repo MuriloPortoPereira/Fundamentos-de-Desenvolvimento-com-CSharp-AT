@@ -1,0 +1,13 @@
+{
+  "Esteticas": [
+    {
+      "EstacaoAtendimento": "CP1",
+      "EstacaoOcupada": true,
+      "Nome": "Tosa Completa (Intima com Corte Ra\u00E7a)",
+      "Categoria": "Estetica",
+      "AnoCriacao": 2025,
+      "CodigoServico": "1234567891234"
+    }
+  ],
+  "Hospedagens": []
+}
